@@ -175,6 +175,8 @@ https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b
 https://reuters-reutersnow-1-eu.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RevnTV.us" tvg-logo="https://i.imgur.com/VUhqVgG.png" group-title="USA",Rev'n
 https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/Revn/index.m3u8
+#EXTINF:-1 tvg-id="RiahTV.us" tvg-logo="https://riahstudio.github.io/riah-tv/logo-512.png" group-title="USA",Riah TV
+https://tv.riahstudio.com/live.m3u8
 #EXTINF:-1 tvg-id="Stadium.us" tvg-logo="https://i.imgur.com/6ae9E8d.png" group-title="USA",Stadium
 https://bcovlive-a.akamaihd.net/e64d564b9275484f85981d8c146fb915/us-east-1/5994000126001/profile_1/976f34cf5a614518b7b539cbf9812080/chunklist_ssaiV.m3u8
 #EXTINF:-1 tvg-id="StrykTV.us" tvg-logo="https://stryktv.com/wp-content/uploads/2021/08/StrykTV-MTS.png" group-title="USA",Stryk TV
@@ -272,13 +274,13 @@ https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeera.qa" tvg-logo="" group-title="News",Al Jazeera
 https://fta.ektv.in/live/318/master.m3u8
 #EXTINF:-1 tvg-id="BBCNews.uk" tvg-logo="" group-title="News",BBC News
-https://tvsen1.aynaott.com/shn6jGTk/index.m3u8
+https://jmp2.uk/plu-65d92a8c8b24c80008e285c0.m3u8
 #EXTINF:-1 tvg-id="CNNInternational.us" tvg-logo="" group-title="News",CNN International
 https://vid.hls.protv.ro/liveibu8/liveibu8_highw/index.m3u8?1
 #EXTINF:-1 tvg-id="DW.de" tvg-logo="" group-title="News",DW
 https://fta.ektv.in/live/116/116_0.m3u8
 #EXTINF:-1 tvg-id="France24.fr" tvg-logo="" group-title="News",France 24
-https://freem3u.xyz/api/live/play.m3u8?vid=96
+https://france24.lls.pbs.org/index.m3u8
 #EXTINF:-1 tvg-id="News24.au" tvg-logo="" group-title="News",News24
 https://skynewsau-live-premium.akamaized.net/hls/live/2105299/skynews/live.m3u8
 #EXTINF:-1 tvg-id="News24World.au" tvg-logo="" group-title="News",News24 World
